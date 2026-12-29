@@ -1,2 +1,4 @@
-1.6.0.0
+1.7.0.0
 https://www.patreon.com/HavocOG
+https://hav0c0g.github.io/launcher/FTLauncher.exe
+f403248cd68b30dff301587e389b1d4bbddca2d6b264a1b99646e297ba0d6d10

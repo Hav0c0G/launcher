@@ -1,0 +1,20 @@
+FT Launcher and Mod Builder
+Copyright (c) 2026 HavocOG. All rights reserved.
+
+You may install and use this software on your own computers, free of charge. Paid features need an
+active membership of HavocOG's Patreon.
+
+Without HavocOG's written permission you may not:
+- copy, share, upload or host this software or any part of it (link to HavocOG's page instead);
+- sell, rent or bundle it;
+- repack, rename, or remove or change the name, credits or this notice;
+- make a new version from it;
+- get around, remove or share the membership lock or its codes.
+
+One file is different: loader.py, which runs inside Blender, is free software under the GNU General
+Public License, version 3 or later. Your rights to that one file are those of that license.
+
+Mods and pictures you make with it from your own work are yours. This gives no rights to Full Throttle
+or to anyone else's models. Unofficial: not made or approved by the Full Throttle developers.
+
+The software is provided as it is, with no warranty.
