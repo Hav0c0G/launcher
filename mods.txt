@@ -14,6 +14,6 @@ Bikes|Godzilla Panigale (fully animated)|DabsDaven||https://www.patreon.com/Dabs
 Misc|R1 sound mod|JaxDevs|Paid|https://www.patreon.com/JaxDevs/posts/yamaha-r1-sound-179421671
 Misc|H2 sound mod|JaxDevs||https://www.patreon.com/JaxDevs/posts/h2-sound-mod-for-179166664
 Misc|ReShade presets and realism shader|JaxDevs||https://www.patreon.com/cw/JaxDevs
-Misc|Lucid Lyrics (song words on the road)|24/7 Studios|Paid|https://247studios.uk/#buy
-Misc|Ride - live camera looks|sqrubzz (qualia)|Paid|https://payhip.com/b/qR53S
+Misc|Lucid Lyrics (song words on the road)|24/7 Studios|Paid|https://247studios.uk/#buy|https://247studios.uk/img/road1.webp
+Misc|Ride - live camera looks|sqrubzz (qualia)|Paid|https://payhip.com/b/qR53S|https://payhip.com/cdn-cgi/image/format=auto/https://pe56d.s3.amazonaws.com/o_1kar2idoo1vmjb6r1t6udj5t6o1f.jpg
 Misc|ZX-10R + S1K sound pack|JaxDevs||https://www.patreon.com/cw/JaxDevs
