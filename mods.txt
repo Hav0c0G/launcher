@@ -1,26 +1,15 @@
-Creator|HavocOG|||https://www.patreon.com/HavocOG
+Creator|HavocOG|||https://www.patreon.com/HavocOG|https://hav0c0g.github.io/launcher/logo.png
 Creator|JaxDevs|||https://www.patreon.com/cw/JaxDevs
 Creator|gmaildevs|||https://www.patreon.com/cw/gmaildevs
 Creator|DabsDaven|||https://www.patreon.com/DabsDaven
-Bikes|Kawasaki Ninja H2R|M (Swervical / Alpine)|Free|https://discord.com/channels/1545890558789161001/1584702452501057646
-Bikes|Honda Fireblade SP|Rekon|Free|https://discord.com/channels/1545890558789161001/1584702452501057646
-Bikes|Yamaha R7 Christmas|papa gmail|Free|https://discord.com/channels/1545890558789161001/1584702452501057646
-Bikes|11 real-life bikes|Lip|Free|https://discord.com/channels/1545890558789161001/1584702452501057646
-Clothes|Shoei X-15 helmet|papa gmail|Free|https://discord.com/channels/1545890558789161001/1584702452501057646
-Clothes|Race helmet|Zeus|Free|https://discord.com/channels/1545890558789161001/1584702452501057646
-Clothes|Alpine boots|Zeus|Free|https://discord.com/channels/1545890558789161001/1584702452501057646
-Clothes|Chain cargo pants|Rekon|Free|https://discord.com/channels/1545890558789161001/1584702452501057646
-Clothes|Shirtless|Alpine|Free|https://discord.com/channels/1545890558789161001/1584702452501057646
-Models|Tattoo hands|Zeus|Free|https://discord.com/channels/1545890558789161001/1584702452501057646
-Models|Phone mount|Zeus|Free|https://discord.com/channels/1545890558789161001/1584702452501057646
-Misc|License plate maker|papa gmail|Free|https://discord.com/channels/1545890558789161001/1584702452501057646
-Misc|Crash blackout|HORIZON|Free|https://discord.com/channels/1545890558789161001/1584702452501057646
-Fixes|Multiplayer rider sound fix 1.1|JaxDevs|Free|https://discord.com/channels/1545890558789161001/1584702452501057646
-Fixes|FPS unlock 1.1|HAZ|Free|https://discord.com/channels/1545890558789161001/1584702452501057646
+Bikes|Yamaha R7 Christmas|gmaildevs|Free|https://www.patreon.com/cw/gmaildevs
+Clothes|Shoei X-15 helmet|gmaildevs|Free|https://www.patreon.com/cw/gmaildevs
+Misc|License plate maker|gmaildevs|Free|https://www.patreon.com/cw/gmaildevs
+Fixes|Multiplayer rider sound fix 1.1|JaxDevs|Free|https://www.patreon.com/cw/JaxDevs
 Bikes|Ninja H2 Roll|JaxDevs||https://www.patreon.com/cw/JaxDevs
 Bikes|M1000RR Roll bundle|JaxDevs||https://www.patreon.com/cw/JaxDevs
 Models|Drag swingarm|JaxDevs||https://www.patreon.com/cw/JaxDevs
-Misc|Bike Phone 5.0 (working phone on your bike)|papa gmail||https://discord.com/channels/1545890558789161001/1585509996270059651
+Misc|Bike Phone 5.0 (working phone on your bike)|gmaildevs||https://www.patreon.com/cw/gmaildevs
 Bikes|Godzilla Panigale (fully animated)|DabsDaven||https://www.patreon.com/DabsDaven/posts/leviathan-that-179669021
 Misc|R1 sound mod|JaxDevs|Paid|https://www.patreon.com/JaxDevs/posts/yamaha-r1-sound-179421671
 Misc|H2 sound mod|JaxDevs||https://www.patreon.com/JaxDevs/posts/h2-sound-mod-for-179166664
