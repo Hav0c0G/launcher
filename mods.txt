@@ -1,6 +1,6 @@
 Creator|HavocOG|||https://www.patreon.com/HavocOG|https://hav0c0g.github.io/launcher/logo.png
-Creator|JaxDevs|||https://www.patreon.com/cw/JaxDevs
-Creator|gmaildevs|||https://www.patreon.com/cw/gmaildevs
+Creator|JaxDevs|||https://www.patreon.com/cw/JaxDevs|https://hav0c0g.github.io/launcher/jaxdevs.jpg
+Creator|gmaildevs|||https://www.patreon.com/cw/gmaildevs|https://hav0c0g.github.io/launcher/gmaildevs.jpg
 Creator|DabsDaven|||https://www.patreon.com/DabsDaven
 Bikes|Yamaha R7 Christmas|gmaildevs|Free|https://www.patreon.com/cw/gmaildevs
 Clothes|Shoei X-15 helmet|gmaildevs|Free|https://www.patreon.com/cw/gmaildevs
@@ -11,7 +11,7 @@ Bikes|M1000RR Roll bundle|JaxDevs||https://www.patreon.com/cw/JaxDevs
 Models|Drag swingarm|JaxDevs||https://www.patreon.com/cw/JaxDevs
 Misc|Bike Phone 5.0 (working phone on your bike)|gmaildevs||https://www.patreon.com/cw/gmaildevs
 Bikes|Godzilla Panigale (fully animated)|DabsDaven||https://www.patreon.com/DabsDaven/posts/leviathan-that-179669021
-Misc|R1 sound mod|JaxDevs|Paid|https://www.patreon.com/JaxDevs/posts/yamaha-r1-sound-179421671
+Misc|R1 sound mod|JaxDevs|Paid|https://www.patreon.com/JaxDevs/posts/yamaha-r1-sound-179421671|https://hav0c0g.github.io/launcher/r1-sound.jpg
 Misc|H2 sound mod|JaxDevs||https://www.patreon.com/JaxDevs/posts/h2-sound-mod-for-179166664
 Misc|ReShade presets and realism shader|JaxDevs||https://www.patreon.com/cw/JaxDevs
 Misc|Lucid Lyrics (song words on the road)|24/7 Studios|Paid|https://247studios.uk/#buy|https://247studios.uk/img/road1.webp
