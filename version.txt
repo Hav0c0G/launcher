@@ -1,4 +1,4 @@
-1.8.1.0
+1.8.2.0
 https://hav0c0g.github.io/launcher/
 https://hav0c0g.github.io/launcher/NV%20Launcher%20and%20Mod%20Builder.exe
-c744be56fc64025fa2ee68026bd6f3b6c29dd71c7d9afa94c5bd9ca9eb7b7bca
+4889b5dbbef2a1a5f8472c8a8a4092d41ffaed44f24af73d9b456bcc96a3df78
