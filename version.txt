@@ -1,4 +1,4 @@
-1.7.1.0
-https://www.patreon.com/HavocOG
-https://hav0c0g.github.io/launcher/FTLauncher.exe
-bbab5901d65867685fb23d390b51f60f40707c22fe2605594d801e86afbe0110
+1.8.1.0
+https://hav0c0g.github.io/launcher/
+https://hav0c0g.github.io/launcher/NV%20Launcher%20and%20Mod%20Builder.exe
+c744be56fc64025fa2ee68026bd6f3b6c29dd71c7d9afa94c5bd9ca9eb7b7bca
